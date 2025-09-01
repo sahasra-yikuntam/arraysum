@@ -5,7 +5,7 @@ int main() {
   int num = sizeof(array) / sizeof(array[0]);
   int arr_sum = 0;
   for (int i = 0; i < num; i++) {
-        sum +=array[i];
+        arr_sum += array[i];
   }
 
   printf("The sum of all the elements of the array is: %d\n", sum);
